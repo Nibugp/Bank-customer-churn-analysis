@@ -109,13 +109,13 @@ Cleaning Actions :
 
 - Customer activity: Inactive customers had a churn rate of 26.85%, compared with 14.27% among active customers.
 
-- Age group: Customers aged 51–60 recorded the highest churn rate at 56.21%, followed by the 41–50 age group at 33.98%.
+- Age group: Customers aged 50–59 recorded the highest churn rate at 56.21%, followed by the 40–49 age group at 33.98%.
 
 - Product relationship: Customers holding three products had an 82.71% churn rate, while those holding four products had a 100% churn rate.   These groups had relatively small customer counts.
 
 - Account balance: Churned customers had an average balance of 91,108.54, compared with 72,745.30 among retained customers.
 
-- Priority segments: Inactive customers aged 41–50 in Germany and France contributed the largest numbers of churned customers among the analysed combinations.
+- Priority segments: Inactive customers aged 40–49 in Germany and France contributed the largest numbers of churned customers among the analysed combinations.
 
 ## Conclusions
 
