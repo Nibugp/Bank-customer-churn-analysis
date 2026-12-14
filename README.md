@@ -1,7 +1,7 @@
 ## Project Overview
 
-An end-to-end business analytics project using SQL and Power BI to analyse customer churn patterns, 
-identify customer segments associated with higher churn and develop data-driven recommendations for customer retention.
+An end-to-end business analytics project using SQL and Power BI to analyse customer churn patterns and 
+identify customer segments associated with higher churn .
 
 ## Business Problem
 
@@ -15,7 +15,7 @@ For this case study, the analysis aims to:
 
 - Compare customer churn behaviour between active and inactive members.
 
-- Identify high-churn customer segments and highlight areas for targeted retention strategies.
+- Identify high-churn customer segments .
 
 ## Dataset
 - **Source:** Bank Customer Churn Dataset 
@@ -93,12 +93,12 @@ Cleaning Actions :
 
 ## Analysis Areas
 
-- Overall customer churn and retention
+- Overall customer churn 
 - Geographic churn patterns
 - Customer engagement and activity
 - Age-group analysis
 - Account balance and product relationships
-- High-churn segment identification and retention prioritisation
+- High-churn segment identification 
 
 
 ## Key Insights
