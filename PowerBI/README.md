@@ -4,10 +4,6 @@
 
 An interactive Power BI dashboard developed to visualise customer churn patterns and explore customer retention across demographic and behavioural segments.
 
-## Dashboard Preview
-
-![Bank Customer Churn Dashboard](Bank_Churn_Dashboard.png)
-
 ## Key Visual Findings
 
 - **Overall Customer Churn:** 2,037 out of 10,000 customers exited the bank, representing a churn rate of 20.37%.
